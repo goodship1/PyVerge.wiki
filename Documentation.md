@@ -30,7 +30,11 @@ address = "DQkwDpRYUyNNnoEZDf5Cb3QVazh4FuPRs9"
 balance = verge.get_Balance(address)
 print(balance)
 #2727317011.5310116
+```
+- get_Block(hash)
 
+Get block takes a string which represents a hash a parameter and returns the block information to user
 
+ 
 
 
