@@ -30,6 +30,10 @@ address = "DQkwDpRYUyNNnoEZDf5Cb3QVazh4FuPRs9"
 balance = verge.get_Balance(address)
 print(balance)
 #2727317011.5310116
+
+
+
+ 
 ```
 - get_Block(hash)
 
@@ -79,7 +83,22 @@ print(block_Info)
 }
 ```
 
+- get_Connectioncount()
 
+get connection count returns the connection the function takes no parameters and returns the connection count to the user
+
+
+
+```python
+
+from PyVerge import PyVerge
+
+verge = PyVerge()
+
+connection = verge.get_Connectioncount()
+
+print(connection)
+#16
 
 
 
